@@ -1,0 +1,21 @@
+{
+  "fruits": {
+    "apple": ["apple", "apples", "granny smith", "red apple", "green apple"],
+    "banana": ["banana", "bananas", "ripe banana", "bunch of bananas"],
+    "orange": ["orange", "oranges"],
+    "grape": ["grape", "grapes", "bunch of grapes"],
+    "mango": ["mango", "mangoes"],
+    "pear": ["pear", "pears"]
+  },
+  "vegetables": {
+    "tomato": ["tomato", "tomatoes"],
+    "potato": ["potato", "potatoes"],
+    "carrot": ["carrot", "carrots"],
+    "onion": ["onion", "onions"],
+    "broccoli": ["broccoli"],
+    "cabbage": ["cabbage", "cabbages"]
+  },
+  "eggs": {
+    "egg": ["egg", "eggs", "chicken egg"]
+  }
+}

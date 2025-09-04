@@ -1,0 +1,32 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker overrides (not default config)
+docker-compose.override.yml
+
+# IDE configs (optional)
+.vscode/
+.idea/
+
+# Environment files (keep only sample)
+.env
+.env.local
